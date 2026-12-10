@@ -2,6 +2,8 @@
 
 An Astro homepage for **Abrajan Tree & Complete Landscaping Service**, inspired by the Gardenx reference supplied by Bryan. Built for client design review, with static Cloudflare Pages hosting and a private Cloudflare Worker for Google reviews and the future Resend contact endpoint.
 
+**Indexing (December 10, 2026):** search indexing is on. At Bryan's request the sitewide `noindex, nofollow` was removed from both layouts and `public/robots.txt` now allows crawling, with the site live on abrajantreeandcompletelandscape.com. Older notes below that mention noindex describe the earlier review stage. No sitemap exists yet.
+
 ## Our Work page — November 15, 2026
 
 Bryan requested a dedicated media-led gallery using the supplied client photos and videos, preserving the approved design. Bryan approved committing and pushing `/our-work/` to `main` for Cloudflare Pages deployment on November 15. The page uses the existing pine, cream, lime, and Manrope palette/type, with a large featured film, a masonry photo gallery, and a dark section of short workday films. No new generated imagery, invented job locations, outcomes, or before/after claims were added.
