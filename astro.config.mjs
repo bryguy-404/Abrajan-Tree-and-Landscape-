@@ -1,7 +1,9 @@
 import { defineConfig } from 'astro/config';
+import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   site: 'https://abrajantreeandcompletelandscape.com',
+  integrations: [sitemap()],
   output: 'static',
   devToolbar: { enabled: false },
   vite: {

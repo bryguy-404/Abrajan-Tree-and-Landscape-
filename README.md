@@ -2,7 +2,7 @@
 
 An Astro homepage for **Abrajan Tree & Complete Landscaping Service**, inspired by the Gardenx reference supplied by Bryan. Built for client design review, with static Cloudflare Pages hosting and a private Cloudflare Worker for Google reviews and the future Resend contact endpoint.
 
-**Indexing (December 10, 2026):** search indexing is on. At Bryan's request the sitewide `noindex, nofollow` was removed from both layouts and `public/robots.txt` now allows crawling, with the site live on abrajantreeandcompletelandscape.com. Older notes below that mention noindex describe the earlier review stage. No sitemap exists yet.
+**Indexing (December 10, 2026):** search indexing is on. At Bryan's request the sitewide `noindex, nofollow` was removed from both layouts and `public/robots.txt` now allows crawling, with the site live on abrajantreeandcompletelandscape.com. Older notes below that mention noindex describe the earlier review stage. `@astrojs/sitemap` generates `/sitemap-index.xml`.
 
 ## Our Work page — November 15, 2026
 

@@ -19,6 +19,7 @@
     "deploy:workers": "npm run build && wrangler deploy -c wrangler.workers.jsonc"
   },
   "dependencies": {
+    "@astrojs/sitemap": "^3.7.7",
     "@fontsource-variable/manrope": "5.3.0",
     "astro": "7.4.1"
   },
